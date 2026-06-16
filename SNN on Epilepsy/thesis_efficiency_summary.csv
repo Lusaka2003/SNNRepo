@@ -1,0 +1,18 @@
+Metric,Value
+Dataset,CHB-MIT Scalp EEG
+Model,Hybrid ResNet1D-SNN
+Input Shape,"(18, 1024)"
+SNN Time Steps (T),25
+Trainable Parameters,"1,094,917"
+--- Performance ---,
+Accuracy,0.0071
+Sensitivity (Seizure Recall),1.0000
+Specificity,0.0000
+F1-Score (Seizure),0.0142
+AUC-ROC,0.5000
+--- Energy Efficiency ---,
+Inference Latency (ms),20.1534
+LIF1 Sparsity,0.8486
+LIF2 Sparsity,1.0000
+LIF1 Mean Spike Rate,0.1514
+Total SOPs/Inference,248026
